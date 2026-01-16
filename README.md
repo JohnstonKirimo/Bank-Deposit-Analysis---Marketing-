@@ -1,0 +1,4 @@
+- A sample of a quick analysis for data/scripting project
+- Goal is to help marketing teams for a bank/fintech/mortgage lenders optimize their customer outreach channel
+- Through this analysis, we're able to perform some tests to see the effectiveness of each channel
+- Finnally, we provide a recommendation on which channel the team should focus their efforts on to maximize customer acquisition and revenue potential
